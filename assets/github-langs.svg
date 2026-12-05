@@ -17,25 +17,25 @@
 <text x="24" y="42" class="t">Languages by code size</text>
 <clipPath id="bar"><rect x="24" y="62" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)"><rect x="24" y="62" width="372" height="10" fill="#1e293b"/>
-<rect x="24.00" y="62" width="286.21" height="10" fill="#b07219"/>
-<rect x="310.21" y="62" width="51.48" height="10" fill="#f1e05a"/>
-<rect x="361.69" y="62" width="14.33" height="10" fill="#3572A5"/>
-<rect x="376.01" y="62" width="13.23" height="10" fill="#e34c26"/>
-<rect x="389.24" y="62" width="4.11" height="10" fill="#89e051"/>
-<rect x="393.36" y="62" width="1.92" height="10" fill="#663399"/>
+<rect x="24.00" y="62" width="285.45" height="10" fill="#b07219"/>
+<rect x="309.45" y="62" width="52.35" height="10" fill="#f1e05a"/>
+<rect x="361.80" y="62" width="14.27" height="10" fill="#3572A5"/>
+<rect x="376.07" y="62" width="13.11" height="10" fill="#e34c26"/>
+<rect x="389.18" y="62" width="4.20" height="10" fill="#89e051"/>
+<rect x="393.38" y="62" width="1.90" height="10" fill="#663399"/>
 </g>
 <rect x="24" y="94" width="11" height="11" rx="3" fill="#b07219"/>
 <text x="42" y="104" class="l">Java</text>
-<text x="200" y="104" text-anchor="end" class="p">76.9%</text>
+<text x="200" y="104" text-anchor="end" class="p">76.7%</text>
 <rect x="220" y="94" width="11" height="11" rx="3" fill="#f1e05a"/>
 <text x="238" y="104" class="l">JavaScript</text>
-<text x="396" y="104" text-anchor="end" class="p">13.8%</text>
+<text x="396" y="104" text-anchor="end" class="p">14.1%</text>
 <rect x="24" y="124" width="11" height="11" rx="3" fill="#3572A5"/>
 <text x="42" y="134" class="l">Python</text>
-<text x="200" y="134" text-anchor="end" class="p">3.9%</text>
+<text x="200" y="134" text-anchor="end" class="p">3.8%</text>
 <rect x="220" y="124" width="11" height="11" rx="3" fill="#e34c26"/>
 <text x="238" y="134" class="l">HTML</text>
-<text x="396" y="134" text-anchor="end" class="p">3.6%</text>
+<text x="396" y="134" text-anchor="end" class="p">3.5%</text>
 <rect x="24" y="154" width="11" height="11" rx="3" fill="#89e051"/>
 <text x="42" y="164" class="l">Shell</text>
 <text x="200" y="164" text-anchor="end" class="p">1.1%</text>
